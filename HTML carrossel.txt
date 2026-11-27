@@ -1,0 +1,120 @@
+<html>
+
+<head>
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <link rel="stylesheet" href="css/mobile.css">
+    <title>Tea new case</title>
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" rel="stylesheet">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fredericka+the+Great&family=Open+Sans:wght@300;400;600&family=Pacifico&display=swap"
+        rel="stylesheet" />
+    
+    <!-- Referência da fonte usada no menu-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Dancing+Script:wght@400..700&family=Lobster&display=swap" rel="stylesheet">
+
+
+</head>
+
+<body>
+
+    <!-- Bibliotescas para realizar um menu interativo - inicio -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/waypoints/4.0.1/jquery.waypoints.min.js"
+        integrity="sha512-CEiA+78TpP9KAIPzqBvxUv8hy41jyI3f2uHi7DGp/Y/Ka973qgSdybNegWFciqh6GrN2UePx2KkflnQUbUhNIA=="
+        crossorigin="anonymous"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/waypoints/4.0.1/shortcuts/sticky.min.js"
+        integrity="sha512-O5YCLUxCY2OBc4rfpnKUIgE4LGuCiW8CrJ7ty4hvkBAAKUOnlbomEFWd3a6ruRnFvO3LG2wiaGiJ1heOvdppvA=="
+        crossorigin="anonymous"></script>
+
+    <script src="./js/script.js" async></script>
+
+    <script src="https://unpkg.com/ionicons@5.0.0/dist/ionicons.js"></script>
+    <!-- Bibliotescas para realizar um menu interativo - fim -->
+
+    <!-- Menu de teste e talvez obsoleto  
+    <main>
+        <div class="menu-principal">
+            <div class="opcoes">
+                <ul>
+                    <li><a href="">Sobre Nós</a></li>
+                    <li><a href="">Nossa Ideia</a></li>
+                    <li><a href="">Presentes</a></li>
+                    <li><a href="">Gratidão</a></li>
+                </ul>
+            </div>
+
+        </div>
+    </main>
+-->
+    
+
+    <section class="slideshow-container">
+        <ul class="slides">
+            <li class="slide fade" data-active>
+                <header>
+                    <nav id="nav-esq">
+                        <ul id="menu-principal">
+                            <li><a href="#sobre-nos">Sobre Nós</a></li>
+                            <li><a href="#nossa-ideia">Nossa Ideia</a></li>
+                            <li><a href="#">Presentes</a></li>
+                            <li><a href="#">Gratidão</a></li>
+                        </ul>
+                    </nav>
+            
+                    <div class="titulo">
+                        <h1>Chá de Casa Nova</h1>
+                        <h2>Carol & Gaab</h2>
+                    </div>
+                </header>
+            </li>
+            <li class="slide fade">
+                <section id="sobre-nos"> 
+                    <div class="container">
+                        <div class="texto">
+                            <h2>Sobre Nós</h2>
+                            <p>
+                                Acreditamos que existam três pilares para um relacionamento: companheirismo, respeito e sabedoria. E por que o último? Bom, achamos que é preciso um pouco de sabedoria para administrar momentos, sejam eles de aconselhamento, acolhimento, raiva ou alegria. Marcamos esses momentos, como um escritor escreve uma página, e sinceramente, esperamos que esse livro nunca se acabe. Ficaremos honrados de ter vocês em mais esse capitulo da nossa história! 
+                            </p>
+                        </div>
+            
+                        <div class="areaImagem">
+                            <img class="img" src="./img/sobre2.png" width="500px" height="500px"> 
+                        </div>
+                    </div>       
+                </section>
+            </li>
+            <li class="slide fade">
+                <section id="nossa-ideia">
+                    <div class="container-2"></div>
+                        <div class="texto">
+                            <h2>Nossa Ideia</h2>
+                            <p>
+                                Quando duas cabeças criativas se juntam, só pode sair coisa boa. Queríamos uma ideia que não fosse tomar muito tempo de vocês e mesmo assim tivesse um grande impacto sobre nós, portanto, pensamos na criação desse site. Onde poderão nos ajudar nessa nova etapa sem sair de casa, mas claro quando tudo tiver arrumadinho, com certeza vamos gostar que vocês vejam o que ajudaram a construir. Esperamos que curtam o site, fizemos com tanto carinho pensando em vocês e na gente!
+                            </p>
+                        </div>
+            
+                        <div class="areaImagem-2">
+                            <img class="img-4" src="./img/lamp.png" width="200px" height="200px">
+                            <img class="img-2" src="./img/cat.png" width="300px" height="300px">
+                        </div>
+            
+                        <div class="areaImagem-3">
+                            <img class="img-3" src="./img/cat2.png" width="300px" height="235px">
+                        </div>
+                    </div>    
+                </section> 
+            </li>
+        </ul>
+        <button class="previous-button" data-change-slide-button="previous">&lt;</button>
+        <button class="next-button" data-change-slide-button="next">&gt;</button>
+    </section>
+
+</body>
+
+</html>

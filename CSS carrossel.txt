@@ -1,0 +1,288 @@
+* {
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+
+/*____________________________*/
+/*         HEADER             */
+/*____________________________*/
+
+header {
+    max-width: 100%;
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.3)), url(../img/Chá\ de\ Casa\ Nova.png);
+    background-position: center center;
+    background-size: contain;
+    border-bottom: 2px solid #524D49;
+
+    position: relative;
+
+}
+
+/*_________NAVEBAR________________*/
+
+header nav#nav-esq {
+    width: 100%;
+    /* O menu ocupa toda a largura do header */
+    height: 72px;
+    /* Ajuste a altura conforme necessário */
+    background-color: #524D49;
+    /* Cor de fundo do menu */
+    display: flex;
+    /* Adiciona Flexbox ao contêiner */
+    justify-content: center;
+    /* Centraliza horizontalmente os itens do menu */
+    align-items: center;
+    /* Centraliza verticalmente os itens do menu */
+
+}
+
+/*____________MENU PRINCIPAL___________________*/
+
+header nav#nav-esq ul#menu-principal {
+
+    margin-left: 0%;
+    display: flex;
+    /* Usar Flexbox para alinhar itens horizontalmente */
+    flex-flow: row wrap;
+}
+
+header nav#nav-esq ul#menu-principal li {
+    list-style-type: none;
+    margin-left: 6rem;
+
+}
+
+header nav#nav-esq ul#menu-principal li a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 30px;
+    text-shadow: 4px 6px 10px #000;
+    padding-bottom: 10px;
+    transition: .3s ease-out ;
+    
+    font-family: "Dancing Script", cursive;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    
+      
+
+}
+
+
+
+header nav#nav-esq ul#menu-principal li a:hover {
+    border-bottom: 1px solid #fff;
+    opacity: .6;
+}
+
+/*_________TiTULO_______________*/
+header div.titulo{
+    position: absolute;
+    width: 100%;
+    height: 300px;
+    text-align: center;
+    top: 40%;
+    color: #fff;
+    font-size: 30px;
+}
+
+
+#sobre-nos {
+    padding: 100 50 50 80;
+    width: 100%;
+    height: 300px;
+    color: #fff;
+    font-size: 25px;
+    max-width: 100%;
+    height: 100vh;
+    text-shadow: 4px 6px 15px #000;
+    background-color: #524D49;
+    background-position: center center;
+    /* Cor de fundo do menu */
+    border-bottom: 2px solid #524D49;
+}
+
+.container {
+    display: flex;
+    /* Adiciona Flexbox ao contêiner */
+    align-items: center;
+}
+
+.areaImagem {
+    float: right;
+    max-width: 50%;
+    margin-left: 100px;
+}
+
+.texto {
+    float: left;
+    max-width: 50%;
+    margin-left: 10px;
+}
+
+.texto p {
+    margin-top: 10px;
+}
+
+
+
+
+#nossa-ideia {
+    padding: 100 50 50 80;
+    width: 100%;
+    height: 300px;
+    color: #fff;
+    font-size: 25px;
+    max-width: 100%;
+    height: 100vh;
+    text-shadow: 4px 6px 15px #000;
+    background-color: #524D49;
+    background-position: center center;
+    /* Cor de fundo do menu */
+    border-bottom: 2px solid #524D49;
+
+}
+
+.container-2 {
+    display: flex;
+    /* Adiciona Flexbox ao contêiner */
+    align-items: center;
+}
+
+.areaImagem-2 {
+    float: right;
+    max-width: 50%;
+    margin-left: 10px;
+}
+
+.areaImagem-3 {
+    float: right;
+    max-width: 20%;
+    margin-left: 50px;
+}
+
+.img-4 {
+    max-width: 100%;
+    margin-bottom: 300px;
+}
+
+.img-2 {
+    max-width: 100%;
+    margin-bottom: 100px;
+}
+
+.img-3 {
+    max-width: 100%;
+    margin-left: 200px;
+}
+
+li {
+    list-style-type: none;
+}
+
+button {
+    cursor: pointer;
+}
+
+.slideshow-container {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.slides {
+    height: 100%;
+}
+
+.slide {
+    width: 100%;
+    height: 100%;
+
+    display: none;
+}
+
+.slide[data-active] {
+    display: block;
+}
+
+.previous-button,
+.next-button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+
+    width: 56px;
+    height: 56px;
+    font-size: 32px;
+    font-weight: bold;
+
+    color: #fff;
+    background: transparent;
+    border: 0;
+}
+
+.previous-button {
+    left: 0;
+    border-top-right-radius: 6px;
+    border-bottom-right-radius: 6px;
+}
+
+
+.next-button {
+    right: 0;
+    border-top-left-radius: 6px;
+    border-bottom-left-radius: 6px;
+}
+
+.previous-button:hover,
+.next-button:hover {
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+.fade {
+    animation-name: fade;
+    animation-duration: 1.2s;
+}
+
+@keyframes fade {
+    from {
+        opacity: 0.8;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/*
+
+.menu-principal {
+    background-color: #ffffff;
+    width: 100%;
+    border-bottom: 2px solid rgb(170, 122, 248);
+    width: 100%;
+}
+
+.opcoes ul li {
+    display: inline-block;
+    color: #000000;
+    margin-left: 20px;
+    padding-left: 12%;
+    font-style: italic;
+
+
+}
+
+.opcoes ul li a {
+    color: #000000;
+    text-decoration: none;
+    font-size: 22px;
+    font-style: initial;
+
+}
+
+*/
