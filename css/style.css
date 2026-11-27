@@ -181,6 +181,7 @@ header {
 /* ==================== SEÇÕES GERAIS ==================== */
 section {
     padding: 100px 0;
+    overflow-x: hidden;
 }
 
 .secao-clara {
@@ -264,7 +265,7 @@ h2 {
 /* ==================== NOSSA IDEIA ==================== */
 .grid-duas-colunas {
     display: grid;
-    grid-template-columns: 1.1fr 0.9fr;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
     gap: 60px;
     align-items: center;
 }
@@ -272,6 +273,12 @@ h2 {
 .texto-ideia p {
     color: var(--cor-texto-suave);
     margin-bottom: 16px;
+}
+
+.texto-ideia,
+.composicao-ilustracao {
+    min-width: 0;
+    width: 100%;
 }
 
 .moldura-decorativa {
@@ -534,15 +541,39 @@ footer .assinatura {
     .galeria-polaroid,
     .grid-duas-colunas,
     .grid-info {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 36px;
     }
 
-    .card-foto.destaque {
-        transform: none;
+    .moldura-decorativa {
+        padding: 24px 16px;
+        gap: 10px;
     }
 
     .menu-toggle {
         display: block;
+    }
+
+    .img-pet {
+        width: 90px;
+        height: 115px;
+    }
+
+    .img-lamp {
+        width: 48px;
+        height: 48px;
+        margin-bottom: 50px;
+    }
+
+    /* Garante que a barra inteira fique clara quando o menu mobile abrir no topo */
+    #navbar.menu-aberto {
+        background: var(--cor-fundo-claro);
+        border-bottom: 1px solid rgba(44, 42, 41, 0.08);
+    }
+
+    #navbar.menu-aberto .logo,
+    #navbar.menu-aberto .menu-toggle {
+        color: var(--cor-texto-principal);
     }
 
     #menu-principal {
@@ -556,7 +587,17 @@ footer .assinatura {
         gap: 20px;
         padding: 24px 0;
         border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.06);
         display: none;
+    }
+
+    /* Corrige o texto branco invisível dentro do menu mobile */
+    #navbar #menu-principal li a {
+        color: var(--cor-texto-principal);
+    }
+
+    #navbar #menu-principal li a:hover {
+        color: var(--cor-terracota);
     }
 
     #menu-principal.ativo {

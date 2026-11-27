@@ -106,13 +106,21 @@ modal.addEventListener("click", (e) => {
 // 5. Menu Mobile
 const menuToggle = document.querySelector(".menu-toggle");
 const menuPrincipal = document.getElementById("menu-principal");
+const navbar = document.getElementById("navbar");
+const iconeMenu = menuToggle.querySelector("ion-icon");
 
 menuToggle.addEventListener("click", () => {
-    menuPrincipal.classList.toggle("ativo");
+    const aberto = menuPrincipal.classList.toggle("ativo");
+    navbar.classList.toggle("menu-aberto", aberto);
+    iconeMenu.setAttribute("name", aberto ? "close-outline" : "menu-outline");
 });
 
 document.querySelectorAll("#menu-principal a").forEach(link => {
-    link.addEventListener("click", () => menuPrincipal.classList.remove("ativo"));
+    link.addEventListener("click", () => {
+        menuPrincipal.classList.remove("ativo");
+        navbar.classList.remove("menu-aberto");
+        iconeMenu.setAttribute("name", "menu-outline");
+    });
 });
 
 // 6. ScrollReveal (Animações suaves)
@@ -125,13 +133,11 @@ const sr = ScrollReveal({
 
 sr.reveal(".efeito-texto", { origin: "bottom" });
 sr.reveal(".efeito-foto", { origin: "bottom", delay: 200 });
-sr.reveal(".efeito-texto2", { origin: "left" });
-sr.reveal(".efeito-foto2", { origin: "right", delay: 200 });
+sr.reveal(".efeito-texto2", { origin: "bottom" });
+sr.reveal(".efeito-foto2", { origin: "bottom", delay: 200 });
 
 // Inicializa a lista ao carregar a página
 renderizarPresentes();
-
-const navbar = document.getElementById("navbar");
 
 window.addEventListener("scroll", () => {
     if (window.scrollY > 50) {
