@@ -1,0 +1,565 @@
+:root {
+    --cor-fundo-claro: #FAF8F5;
+    --cor-fundo-areia: #F0EBE3;
+    --cor-verde-oliva: #4A5749;
+    --cor-terracota: #B87D65;
+    --cor-terracota-hover: #9E654E;
+    --cor-texto-principal: #2C2A29;
+    --cor-texto-suave: #66615E;
+    --cor-branco: #FFFFFF;
+    --fonte-titulo: 'Cormorant Garamond', Georgia, serif;
+    --fonte-corpo: 'Plus Jakarta Sans', sans-serif;
+    --sombra-suave: 0 12px 32px rgba(44, 42, 41, 0.06);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--fonte-corpo);
+    color: var(--cor-texto-principal);
+    background-color: var(--cor-fundo-claro);
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* ==================== NAVBAR ==================== */
+#navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 76px;
+    padding: 0 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: transparent;
+    z-index: 1000;
+    transition: all 0.35s ease;
+}
+
+#navbar .logo,
+#navbar #menu-principal li a,
+#navbar .menu-toggle {
+    color: var(--cor-branco);
+    transition: color 0.35s ease;
+}
+
+/* Estilo ativado ao rolar a página */
+#navbar.rolagem {
+    background: rgba(250, 248, 245, 0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(44, 42, 41, 0.08);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+}
+
+#navbar.rolagem .logo,
+#navbar.rolagem #menu-principal li a,
+#navbar.rolagem .menu-toggle {
+    color: var(--cor-texto-principal);
+}
+
+#menu-principal {
+    display: flex;
+    list-style: none;
+    gap: 36px;
+}
+
+#menu-principal li a {
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    position: relative;
+    padding-bottom: 4px;
+}
+
+#menu-principal li a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 1.5px;
+    background-color: var(--cor-terracota);
+    transition: width 0.3s ease;
+}
+
+#menu-principal li a:hover {
+    color: var(--cor-terracota);
+}
+
+#menu-principal li a:hover::after {
+    width: 100%;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* ==================== HERO / HEADER ==================== */
+header {
+    min-height: 100vh;
+    min-height: 100dvh; /* Garante tela cheia exata também no mobile */
+    padding-top: 76px;
+    background: linear-gradient(rgba(30, 28, 26, 0.45), rgba(30, 28, 26, 0.55)),
+                url('../img/Chá de Casa Nova.png') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--cor-branco);
+}
+
+.hero-content {
+    max-width: 720px;
+    padding: 20px;
+}
+
+.subtitulo-hero {
+    display: block;
+    font-size: 13px;
+    letter-spacing: 4px;
+    margin-bottom: 16px;
+    opacity: 0.9;
+}
+
+.hero-content h1 {
+    font-family: var(--fonte-titulo);
+    font-size: clamp(48px, 7vw, 82px);
+    font-weight: 600;
+    line-height: 1.1;
+    margin-bottom: 12px;
+}
+
+.nomes-casal {
+    font-family: var(--fonte-titulo);
+    font-style: italic;
+    font-size: clamp(26px, 4vw, 38px);
+    margin-bottom: 32px;
+    opacity: 0.95;
+}
+
+.btn-principal {
+    display: inline-block;
+    padding: 14px 32px;
+    background-color: var(--cor-terracota);
+    color: var(--cor-branco);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border-radius: 50px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-principal:hover {
+    background-color: var(--cor-terracota-hover);
+    transform: translateY(-2px);
+}
+
+/* ==================== SEÇÕES GERAIS ==================== */
+section {
+    padding: 100px 0;
+}
+
+.secao-clara {
+    background-color: var(--cor-fundo-claro);
+}
+
+.secao-areia {
+    background-color: var(--cor-fundo-areia);
+}
+
+.secao-verde {
+    background-color: var(--cor-verde-oliva);
+    color: var(--cor-branco);
+}
+
+.cabecalho-secao {
+    text-align: center;
+    max-width: 680px;
+    margin: 0 auto 60px;
+}
+
+.icone-secao {
+    font-size: 28px;
+    color: var(--cor-terracota);
+    margin-bottom: 8px;
+}
+
+.tag-secao {
+    display: block;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: var(--cor-terracota);
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.secao-verde .tag-secao {
+    color: #D6CFC7;
+}
+
+h2 {
+    font-family: var(--fonte-titulo);
+    font-size: clamp(36px, 5vw, 48px);
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.descricao-secao {
+    color: var(--cor-texto-suave);
+    font-size: 16px;
+}
+
+/* ==================== SOBRE NÓS (GALERIA) ==================== */
+.galeria-polaroid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    align-items: center;
+}
+
+.card-foto {
+    background: var(--cor-branco);
+    padding: 14px 14px 36px;
+    border-radius: 4px;
+    box-shadow: var(--sombra-suave);
+    transition: transform 0.3s ease;
+}
+
+.card-foto:hover {
+    transform: translateY(-6px);
+}
+
+.card-foto img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    display: block;
+}
+
+/* ==================== NOSSA IDEIA ==================== */
+.grid-duas-colunas {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.texto-ideia p {
+    color: var(--cor-texto-suave);
+    margin-bottom: 16px;
+}
+
+.moldura-decorativa {
+    background: var(--cor-branco);
+    padding: 36px;
+    border-radius: 16px;
+    box-shadow: var(--sombra-suave);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+}
+
+.img-pet {
+    width: 120px;
+    height: 150px;
+    object-fit: contain;
+}
+
+.img-lamp {
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+    margin-bottom: 70px;
+}
+
+/* ==================== LISTA DE PRESENTES ==================== */
+.filtros-presentes {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 44px;
+}
+
+.filtro-btn {
+    padding: 8px 22px;
+    border: 1px solid rgba(44, 42, 41, 0.2);
+    background: transparent;
+    border-radius: 30px;
+    font-family: var(--fonte-corpo);
+    font-size: 14px;
+    color: var(--cor-texto-principal);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.filtro-btn.ativo,
+.filtro-btn:hover {
+    background-color: var(--cor-verde-oliva);
+    color: var(--cor-branco);
+    border-color: var(--cor-verde-oliva);
+}
+
+.grid-presentes {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 28px;
+}
+
+.card-presente {
+    background: var(--cor-branco);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: var(--sombra-suave);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.3s ease;
+}
+
+.card-presente:hover {
+    transform: translateY(-5px);
+}
+
+.presente-icone-topo {
+    height: 150px;
+    background-color: var(--cor-fundo-areia);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 48px;
+    color: var(--cor-terracota);
+}
+
+.presente-info {
+    padding: 24px;
+    text-align: center;
+}
+
+.presente-categoria {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: var(--cor-texto-suave);
+}
+
+.presente-info h3 {
+    font-family: var(--fonte-titulo);
+    font-size: 24px;
+    margin: 6px 0 8px;
+}
+
+.presente-preco {
+    font-weight: 600;
+    color: var(--cor-verde-oliva);
+    font-size: 18px;
+    margin-bottom: 18px;
+}
+
+.btn-presentear {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--cor-terracota);
+    color: var(--cor-branco);
+    border: none;
+    border-radius: 8px;
+    font-family: var(--fonte-corpo);
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-presentear:hover {
+    background-color: var(--cor-terracota-hover);
+}
+
+/* ==================== FOOTER ==================== */
+footer {
+    background-color: #2C2A29;
+    color: #D6CFC7;
+    text-align: center;
+    padding: 60px 24px;
+}
+
+footer h2 {
+    color: var(--cor-branco);
+    margin-bottom: 12px;
+}
+
+footer .assinatura {
+    display: block;
+    margin-top: 24px;
+    font-family: var(--fonte-titulo);
+    font-style: italic;
+    font-size: 22px;
+    color: var(--cor-terracota);
+}
+
+/* ==================== MODAL de Reserva ==================== */
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 2000;
+}
+
+.modal-overlay.aberto {
+    display: flex;
+}
+
+.modal-box {
+    background: var(--cor-branco);
+    max-width: 440px;
+    width: 100%;
+    padding: 36px 28px;
+    border-radius: 16px;
+    text-align: center;
+    position: relative;
+}
+
+.fechar-modal {
+    position: absolute;
+    top: 14px;
+    right: 18px;
+    background: none;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: var(--cor-texto-suave);
+}
+
+.modal-valor {
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--cor-verde-oliva);
+    margin: 8px 0 16px;
+}
+
+.modal-instrucao {
+    font-size: 14px;
+    color: var(--cor-texto-suave);
+    margin-bottom: 20px;
+}
+
+.campo-recado {
+    margin-bottom: 16px;
+}
+
+.campo-recado input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid rgba(44, 42, 41, 0.2);
+    border-radius: 8px;
+    font-family: var(--fonte-corpo);
+    font-size: 14px;
+    color: var(--cor-texto-principal);
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.campo-recado input:focus {
+    border-color: var(--cor-verde-oliva);
+}
+
+.btn-whatsapp {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    padding: 14px 20px;
+    background-color: var(--cor-verde-oliva);
+    color: var(--cor-branco);
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 500;
+    font-size: 15px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-whatsapp:hover {
+    background-color: #3B463A;
+    transform: translateY(-2px);
+}
+
+.btn-whatsapp ion-icon {
+    font-size: 22px;
+}
+
+.feedback-copia {
+    display: block;
+    margin-top: 10px;
+    font-size: 13px;
+    color: var(--cor-verde-oliva);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.feedback-copia.visivel {
+    opacity: 1;
+}
+
+/* ==================== RESPONSIVIDADE ==================== */
+@media (max-width: 860px) {
+    .galeria-polaroid,
+    .grid-duas-colunas,
+    .grid-info {
+        grid-template-columns: 1fr;
+    }
+
+    .card-foto.destaque {
+        transform: none;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    #menu-principal {
+        position: absolute;
+        top: 76px;
+        left: 0;
+        width: 100%;
+        background: var(--cor-fundo-claro);
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 24px 0;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+        display: none;
+    }
+
+    #menu-principal.ativo {
+        display: flex;
+    }
+}

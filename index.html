@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chá de Casa Nova | Carol & Gaab</title>
+
+    <!-- Tipografia Elegante (Serifada + Sans-serif moderna) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Ícones Lucide / Ionicons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+    <!-- ScrollReveal -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navegação Glassmorphism -->
+    <header id="inicio">
+        <nav id="navbar">
+            <a href="#inicio" class="logo">C & G</a>
+            <ul id="menu-principal">
+                <li><a href="#sobre-nos">Sobre Nós</a></li>
+                <li><a href="#nossa-ideia">Nossa Ideia</a></li>
+                <li><a href="#presentes">Presentes</a></li>
+            </ul>
+            <button class="menu-toggle" aria-label="Abrir menu">
+                <ion-icon name="menu-outline"></ion-icon>
+            </button>
+        </nav>
+
+        <div class="hero-content">
+            <span class="subtitulo-hero">UM NOVO CAPÍTULO COMEÇA</span>
+            <h1>Chá de Casa Nova</h1>
+            <p class="nomes-casal">Carol & Gaab</p>
+            <a href="#presentes" class="btn-principal">Ver Lista de Presentes</a>
+        </div>
+    </header>
+
+    <!-- Seção Sobre Nós -->
+    <section id="sobre-nos" class="secao-clara">
+        <div class="container">
+            <div class="cabecalho-secao efeito-texto">
+                <ion-icon name="heart-outline" class="icone-secao"></ion-icon>
+                <span class="tag-secao">Nossa História</span>
+                <h2>Sobre Nós</h2>
+                <p class="descricao-secao">
+                    Acreditamos que existam três pilares para um relacionamento: <strong>companheirismo, respeito e sabedoria</strong>. É preciso sabedoria para administrar cada momento — seja de acolhimento, aconselhamento, ou pura alegria. Marcamos esses momentos como quem escreve uma página, e esperamos que esse livro nunca acabe. Ficaremos honrados de ter vocês em mais esse capítulo!
+                </p>
+            </div>
+
+            <div class="galeria-polaroid efeito-foto">
+                <div class="card-foto">
+                    <img src="./img/header.capa.jpg" alt="Carol e Gaab">
+                </div>
+                <div class="card-foto">
+                    <img src="./img/us.JPEG" alt="Nosso momento">
+                </div>
+                <div class="card-foto">
+                    <img src="./img/header.capa2.jpeg" alt="Nossa história">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Nossa Ideia -->
+    <section id="nossa-ideia" class="secao-areia">
+        <div class="container grid-duas-colunas">
+            <div class="texto-ideia efeito-texto2">
+                <ion-icon name="sparkles-outline" class="icone-secao"></ion-icon>
+                <span class="tag-secao">Como Funciona</span>
+                <h2>Nossa Ideia</h2>
+                <p>
+                    Quando duas cabeças criativas se juntam, só pode sair coisa boa. Queríamos algo prático que não tomasse muito tempo de vocês, mas que tivesse um impacto enorme no nosso novo lar.
+                </p>
+                <p>
+                    Criamos este espaço para que possam nos ajudar nessa nova etapa sem sair de casa. E claro: assim que tudo estiver arrumadinho, queremos receber vocês para verem de perto o que ajudaram a construir!
+                </p>
+            </div>
+
+            <div class="composicao-ilustracao efeito-foto2">
+                <div class="moldura-decorativa">
+                    <img class="img-pet" src="./img/cat.png" alt="Mascote 1">
+                    <img class="img-lamp" src="./img/lamp.png" alt="Ideia">
+                    <img class="img-pet" src="./img/cat2.png" alt="Mascote 2">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Lista de Presentes -->
+    <section id="presentes" class="secao-clara">
+        <div class="container">
+            <div class="cabecalho-secao">
+                <ion-icon name="gift-outline" class="icone-secao"></ion-icon>
+                <span class="tag-secao">Mimos para o Lar</span>
+                <h2>Lista de Presentes</h2>
+                <p class="descricao-secao">
+                    Escolha um item abaixo para nos presentear!
+                </p>
+            </div>
+
+            <!-- Filtros por Categoria -->
+            <div class="filtros-presentes">
+                <button class="filtro-btn ativo" data-categoria="todos">Todos</button>
+                <button class="filtro-btn" data-categoria="cozinha">Cozinha</button>
+                <button class="filtro-btn" data-categoria="sala">Sala & Estar</button>
+                <button class="filtro-btn" data-categoria="quarto">Quarto & Banho</button>
+            </div>
+
+            <!-- Grid de Cards de Presentes -->
+            <div class="grid-presentes" id="lista-presentes">
+                <!-- Os cards são renderizados via JS para facilitar manutenção -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé de Gratidão -->
+    <footer>
+        <div class="container">
+            <h2>Gratidão</h2>
+            <p>Obrigado por fazerem parte da nossa história e celebrarem essa conquista conosco.</p>
+            <span class="assinatura">Com carinho, Carol & Gaab ♥</span>
+        </div>
+    </footer>
+
+    <!-- Modal de Reserva / Contato via WhatsApp -->
+    <div id="modal-presente" class="modal-overlay">
+        <div class="modal-box">
+            <button class="fechar-modal" id="fechar-modal">×</button>
+            <span class="tag-secao">Confirmar Presente</span>
+            <h3 id="modal-titulo">Nome do Presente</h3>
+            <p class="modal-valor" id="modal-valor">R$ 0,00</p>
+            <p class="modal-instrucao">
+                Para evitar presentes repetidos ou combinar a entrega/contribuição, envie uma mensagem direta para nós no WhatsApp:
+            </p>
+
+            <div class="campo-recado">
+                <input type="text" id="nome-convidado" placeholder="Seu nome (opcional)">
+            </div>
+
+            <a id="btn-whatsapp-presente" href="#" target="_blank" class="btn-whatsapp">
+                <ion-icon name="logo-whatsapp"></ion-icon>
+                Combinar pelo WhatsApp
+            </a>
+        </div>
+    </div>
+
+    <script src="./js/reveal.js"></script>
+</body>
+
+</html>
